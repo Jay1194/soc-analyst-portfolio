@@ -17,5 +17,5 @@ Hands-on Tier 1 SOC investigations demonstrating alert triage, SIEM querying (Sp
 | 03 | *(Coming Soon – Microsoft Sentinel & Azure)* | — | — | — | — |
 
 ## Contact
-- **LinkedIn:** ////
+- **LinkedIn:** [My Linkdn](https://www.linkedin.com/in/jaydentaylordev/)
 - **Email:** thomastaylor.dev@gmail.com
