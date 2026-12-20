@@ -12,7 +12,7 @@ Hands-on Tier 1 SOC investigations demonstrating alert triage, SIEM querying (Sp
 | # | Incident | Attack Type | Tools Used | Verdict | Report |
 | :- | :--- | :--- | :--- | :--- | :--- |
 | 01 | **Alert #8816 – Spoofed Amazon Email & Blocked URL** | Phishing / Malicious Link | Splunk, TryDetectThis | True Positive (Contained) | [View Report](./01-phishing-blocked-url-alert-8816/README.md) |
-| 02 | **Brutus – Linux SSH Brute-Force & Post-Exploitation** | SSH Brute-Force / Persistence | PowerShell, Linux Logs (`auth.log`, `wtmp`) | True Positive (Escalated) | [View Report](./02-linux-ssh-compromise-brutus/README.md) |
+| 02 | **Brutus – Linux SSH Brute-Force & Post-Exploitation** | SSH Brute-Force / Persistence | PowerShell, Linux Logs (`auth.log`, `wtmp`) | True Positive (Escalated) | [View Report](./02-linux-ssh-compromise-brutus/README.MD) |
 | 03 | *(Coming Soon – Microsoft Sentinel & Azure)* | — | — | — | — |
 
 ## Contact
