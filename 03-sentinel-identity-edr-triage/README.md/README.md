@@ -47,7 +47,7 @@ union withsource=TableName *
 ### 2. Alert & Entity Triage
 Confirmed `win11a.pkwork.onmicrosoft.com`, `PKWORK\mirage`, and `1102 - The audit log was cleared.` inside `snc20f37c2-a7c4-4909-9448-335c1938c451`.
 
-![Case 1 entities, rule details, and Event 1102](screenshots/04-case1-entities-and-1102.jpg)
+![Case 1 entities, rule details, and Event 1102](screenshots/04-case1-entities-and-1102.png)
 
 ### 3. Scoped Windows SecurityEvent Pivot
 Scoped directly to `win11a` and `mirage`, isolating **1** grouped result (`Count = 2` for `EventID 1102`).
@@ -81,7 +81,7 @@ search in (OktaV2_CL) "mirage" or "win11a"
 
 ![Cross-source correlation counts](screenshots/06-edr-identity-correlation.png)
 ![CrowdStrikeAlerts sample rows for win11a](screenshots/07a-crowdstrike-win11a-samples.png)
-![OktaV2_CL sample rows](screenshots/07b-okta-samples.jpg)
+![OktaV2_CL sample rows](screenshots/07b-okta-samples.png)
 
 ## Triage Decision & Escalation Rationale
 Classified as **True Positive – Escalate** because log clearing (`T1070.001`) overlapped with endpoint alerts on `cs-aid-win11a-0001` and privileged/MFA Okta activity. Escalating to Incident Response and Identity teams ensures containment, credential validation, and deduplication checks happen before closure.
