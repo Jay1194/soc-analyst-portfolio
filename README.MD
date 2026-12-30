@@ -2,8 +2,6 @@
 
 Hands-on Tier SOC investigations covering alert triage, SIEM querying (Splunk SPL and KQL), raw log forensics, EDR/identity correlation, threat intelligence enrichment, IOC extraction, and structured escalation reporting.
 
-> **Scope Note:** Investigations are based on sanitized lab datasets (TryHackMe SOC Simulator, Hack The Box Sherlocks, and a deployed Microsoft Sentinel/Defender training workspace). All external indicators are defanged.
-
 ## Tools & Frameworks
 - **SIEM, EDR & Log Analysis:** Splunk Enterprise, Microsoft Sentinel, Microsoft Defender XDR (Advanced hunting / KQL), Windows PowerShell (`Select-String`, .NET binary parsing)
 - **Data Sources / Artifacts:** Firewall logs, email gateway logs, Linux system logs (`auth.log`, `wtmp`), Windows `SecurityEvent`, `CrowdStrikeAlerts`, `OktaV2_CL`, `AzureActivity_CL`, `AWSCloudTrail`
