@@ -1,6 +1,6 @@
 # SOC Analyst Portfolio – Incident Investigations
 
-Hands-on Tier 1 SOC investigations covering alert triage, SIEM querying (Splunk SPL and KQL), raw log forensics, EDR/identity correlation, threat intelligence enrichment, IOC extraction, and structured escalation reporting.
+Hands-on Tier SOC investigations covering alert triage, SIEM querying (Splunk SPL and KQL), raw log forensics, EDR/identity correlation, threat intelligence enrichment, IOC extraction, and structured escalation reporting.
 
 > **Scope Note:** Investigations are based on sanitized lab datasets (TryHackMe SOC Simulator, Hack The Box Sherlocks, and a deployed Microsoft Sentinel/Defender training workspace). All external indicators are defanged.
 
